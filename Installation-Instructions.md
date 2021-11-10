@@ -105,7 +105,7 @@ Alternatively, you can find your robot's hostname by plugging a USB keyboard int
 ```
 - Verify that the the 'ros_version' field matches the ROS version you are running. This field will default to "noetic".
 ```
-***ros_version="indigo"***
+***ros_version="noetic"***
 ```
 - Save and close baxter.sh script
 
