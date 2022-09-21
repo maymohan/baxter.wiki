@@ -39,9 +39,9 @@ rosdep update
 ```
 
 ### Install Baxter SDK 
-- Change directory to your ros workspace
+- Change directory to the source folder of your ros workspace
 ```
-cd ~/ros_ws
+cd ~/ros_ws/src/
 ```
 - I recommend making a directory for all baxter related packages here
 ```
